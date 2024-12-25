@@ -1,6 +1,6 @@
 The Event Block is a Creative-only invisible block that aims to provide users with information regarding current VaultAdditions Events [Link to the VaultAdditions page], alongside displaying the next scheduled event
 
-## Display
+## Functionality
 If an event is currently active, it displays these lines:
 - `Event active until: {days}d {hours}h {minutes}m {seconds}s` e.g `Event active until: 2d 20h 5m 49s`
 - `{The given Event Display message configured in the vaultadditions_event.json config}`
