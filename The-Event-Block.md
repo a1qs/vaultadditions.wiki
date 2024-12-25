@@ -1,5 +1,3 @@
-# The Event Block
-
 The Event Block is a Creative-only invisible block that aims to provide users with information regarding current VaultAdditions Events [Link to the VaultAdditions page], alongside displaying the next scheduled event
 
 ### Display
