@@ -1,4 +1,4 @@
-This page contains information about various Blocks that do not warrant their own pages.<br><br>
+This page contains information about various Blocks that do not warrant their own pages.<br>
 
 ### Facing Carpet Block
 - This is a simple Block class that creates a carpet block that faces any direction and does not break if theres no block below it.
