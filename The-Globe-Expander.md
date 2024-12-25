@@ -16,6 +16,8 @@ _If you receive an error, it likely means that one of the dimensions has a World
 If no error appears, the animation will start as normal for the Block and the World Border will expand, notifying the Chat after the animation ends.<br>
 The player will receive Power points based on the amount of Power Crystals submitted and will grow in size (Exclusively visual, hitboxes do not change), which can be configured and capped in the ServerConfigs [Link to ServerConfigs].<br><br><br>
 
+If a current Event [Link to Events page] is occuring and the Globe Expander consumes Crystals to enable the Event, the Border will not expand, instead counting towards the event exclusively. If a Crystal Submission reaches the required crystals the Event Start message will be sent in chat.
+
 ### Technical
 - The Globe Expander makes use of both a ClientTicker as well as an Server Ticker (May be changed in a future update to only be a Client Ticker)
 - The Globe Expander is a Block Entity which also makes use of an BlockEntityRenderer to display the rotating Crystal.
