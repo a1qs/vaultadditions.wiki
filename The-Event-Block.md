@@ -1,6 +1,6 @@
 The Event Block is a Creative-only invisible block that aims to provide users with information regarding current VaultAdditions Events [Link to the VaultAdditions page], alongside displaying the next scheduled event
 
-### Display
+## Display
 If an event is currently active, it displays these lines:
 - `Event active until: {days}d {hours}h {minutes}m {seconds}s` e.g `Event active until: 2d 20h 5m 49s`
 - `{The given Event Display message configured in the vaultadditions_event.json config}`
@@ -16,7 +16,7 @@ Otherwise it displays these lines:
 
 
 
-### Technical
+## Technical
 - The text on the Event Block refreshes every 20 ingame ticks (1 second at 20TPS)
 - The text is hardcoded, it cannot be modified while also persisting, for that theres the FloatingTextComponent Block from the Vault mod.
 - The Event block uses a BlockEntityRenderer to display the text to players visually, following the players camera orientation
