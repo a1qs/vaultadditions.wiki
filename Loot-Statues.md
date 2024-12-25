@@ -7,7 +7,7 @@ If the Statue has been placed and it is crouch-clicked by a player, a new menu w
 
 
 Upon being placed and the item selected, it will attempt to insert items into an ItemHandler below it, this may be a chest, a hopper, a barrel, or really anything that can hold items.
-For each outputted item, based on an interval that is configurable in its respective [Config](https://github.com/a1qs/vaultadditions/wiki/Loot_Statue#configuration) file, it reduces the `itemsRemaining` counter, if that counter reaches 0, the statue will stop generating and the nametag will signify if the statue is dead.<br>
+For each outputted item, based on an interval that is configurable in its respective [Config](https://github.com/a1qs/vaultadditions/wiki/Loot-Statues#configuration) file, it reduces the `itemsRemaining` counter, if that counter reaches 0, the statue will stop generating and the nametag will signify if the statue is dead.<br>
 The item for the statues will also signify the name, the generating item of the statue and its status.
 
 ![image](https://github.com/user-attachments/assets/e52f5c7a-a50b-4c9e-b016-f7512c3cd24f)
