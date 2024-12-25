@@ -1,4 +1,3 @@
-# The Globe Expander
 This Block handles various parts of the VaultAdditions mod, most importantly the expansion of the World Borders.
 The texture of the Globe Expander resembles the earth, with the texture being gracefully ~stolen~ yoinked from [Supplementaries](https://github.com/MehVahdJukaar/Supplementaries).<br><br>
 
