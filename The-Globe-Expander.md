@@ -13,7 +13,7 @@ If none of these apply, the Overworld, the Nether and the End increase their bor
 For the Nether and the End you may define an additional multiplier in the ServerConfig [Link to ServerConfig] to the base Power Crystal expansion, e.g for the Nether a 8x multiplier to account for the 8:1 block ratio between the Nether and the Overworld.<br><br>
 _If you receive an error, it likely means that one of the dimensions has a World Border that exceeds the max possible size, this will be logged in the Server Console._<br><br>
 If no error appears, the animation will start as normal for the Block and the World Border will expand, notifying the Chat after the animation ends.<br>
-The player will receive Power points based on the amount of Power Crystals submitted and will grow in size (Exclusively visual, hitboxes do not change), which can be configured and capped in the ServerConfigs [Link to ServerConfigs].<br><br><br>
+The player will receive Power points based on the amount of Power Crystals submitted and will grow in size (Exclusively visual, hitboxes do not change), which can be configured and capped in the ServerConfigs [Link to ServerConfigs].<br><br>
 
 If a current Event [Link to Events page] is occuring and the Globe Expander consumes Crystals to enable the Event, the Border will not expand, instead counting towards the event exclusively. If a Crystal Submission reaches the required crystals the Event Start message will be sent in chat.
 
