@@ -1,7 +1,7 @@
 This Block handles various parts of the VaultAdditions mod, most importantly the expansion of the World Borders.
 The texture of the Globe Expander resembles the earth, with the texture being gracefully ~stolen~ yoinked from [Supplementaries](https://github.com/MehVahdJukaar/Supplementaries).<br><br>
 
-### Functionality
+## Functionality
 Upon right clicking with any item that is NOT a Power Crystal, a client display message will display the current border size.<br>
 If the used Item is a Power Crystal, there are a few steps considered in the code
 
@@ -17,7 +17,7 @@ The player will receive Power points based on the amount of Power Crystals submi
 
 If a current Event [Link to Events page] is occuring and the Globe Expander consumes Crystals to enable the Event, the Border will not expand, instead counting towards the event exclusively. If a Crystal Submission reaches the required crystals the Event Start message will be sent in chat.
 
-### Technical
+## Technical
 - The Globe Expander makes use of both a ClientTicker as well as an Server Ticker (May be changed in a future update to only be a Client Ticker)
 - The Globe Expander is a Block Entity which also makes use of an BlockEntityRenderer to display the rotating Crystal.
 
