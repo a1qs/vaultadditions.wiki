@@ -1,4 +1,3 @@
-# Miscellaneous Blocks
 This page contains information about various Blocks that do not warrant their own pages.<br><br>
 
 ### Facing Carpet Block
